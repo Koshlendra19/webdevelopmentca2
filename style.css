@@ -1,0 +1,141 @@
+/* =======================
+   GLOBAL STYLES
+   ======================= */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #928f8f;
+}
+
+h1, h2 {
+    margin: 0;
+    padding: 10px 0;
+}
+
+
+/* =======================
+   NAVBAR STYLING
+   ======================= */
+
+.navbar {
+    background: #151010;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    color: rgb(240, 239, 244);
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.navbar ul li a:hover {
+    color: #00aaff;
+}
+
+
+/* =======================
+   HOME PAGE STYLES
+   ======================= */
+
+.home-container {
+    text-align: center;
+    padding: 100px;
+    width:1100px;
+}
+
+
+/* =======================
+   ABOUT PAGE STYLES
+   ======================= */
+
+.about-container {
+    width: 80%;
+    margin: 40px;
+    padding: 10px;
+    border-radius: 40px;
+    background: rgb(148, 165, 202);
+}
+
+.about-container img {
+    width: 180px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+
+/* =======================
+   SKILLS PAGE STYLES
+   ======================= */
+
+.skills-container {
+    width: 90%;
+    margin: auto;
+    padding: 40px;
+}
+
+.skill-cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #595688a9;
+    padding: 20px;
+    width: 30%;
+    border: 2px solid #444;
+    border-radius: 10px;
+}
+
+
+/* =======================
+   CONTACT FORM STYLES
+   ======================= */
+
+.contact-form {
+    width: 60%;
+    margin: 80px;
+    padding: 40px;
+    background: rgb(182, 153, 153);
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: 1px solid #150f0f;
+}
+
+.contact-form button {
+    background: #222;
+    color: white;
+    padding: 30px 20px;
+    border:none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: #8add84;
+}
+
+
